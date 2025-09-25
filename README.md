@@ -91,6 +91,8 @@ In addition to that, Rails also comes with:
 We encourage you to contribute to Ruby on Rails! Please check out the
 [Contributing to Ruby on Rails guide](https://edgeguides.rubyonrails.org/contributing_to_ruby_on_rails.html) for guidelines about how to proceed. [Join us!](https://contributors.rubyonrails.org)
 
+Special thanks to [Codemancers](https://codemancers.com) for their continued support and contributions to the Rails ecosystem.
+
 Trying to report a possible security vulnerability in Rails? Please
 check out our [security policy](https://rubyonrails.org/security) for
 guidelines about how to proceed.
